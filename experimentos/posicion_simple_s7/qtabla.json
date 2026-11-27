@@ -1,0 +1,28 @@
+{
+  "estado": "posicion",
+  "forma": [
+    8,
+    8,
+    4,
+    3
+  ],
+  "indices": [
+    "x",
+    "y",
+    "theta(0=N,1=E,2=S,3=O)",
+    "accion"
+  ],
+  "acciones": [
+    "GIRAR_IZQ",
+    "GIRAR_DER",
+    "AVANZAR"
+  ],
+  "alpha": 0.02,
+  "gamma": 0.99,
+  "epsilon_final": 0.05,
+  "episodios_entrenados": 500000,
+  "fecha": "2026-11-26T21:32:20",
+  "recompensa": "simple",
+  "tiempo_entrenamiento_s": 303.22,
+  "seed": 7
+}

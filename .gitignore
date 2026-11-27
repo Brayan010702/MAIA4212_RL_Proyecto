@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Scripts que solo generan el informe (el informe se sube en PDF)
+informe.py
+docx_util.py
+figuras.py
+informe.docx
+
+# Enunciado del curso
+entrega-final.md
+
+# Registros por episodio de los 12 experimentos (23 MB). Se regeneran con
+# `python experimentos.py`; las Q-tablas, convergencia.csv y evaluacion.json si se suben.
+experimentos/*/entrenamiento.csv.gz
+
+# Temporales
+resultados/barrido/
+*.zip
+*.log

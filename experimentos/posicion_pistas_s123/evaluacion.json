@@ -1,0 +1,15 @@
+{
+  "episodios": 1000,
+  "tasa_exito": 0.363,
+  "tasa_choque": 0.637,
+  "tasa_timeout": 0.0,
+  "recompensa_promedio": -20.162,
+  "pasos_promedio_exitos": 15.0,
+  "tipos_choque": {
+    "obstaculo_entro": 14,
+    "colision_simultanea": 289,
+    "avanzo_contra_obstaculo": 334
+  },
+  "proporcion_giros": 0.06311196253724993,
+  "episodios_con_bucle": 0
+}

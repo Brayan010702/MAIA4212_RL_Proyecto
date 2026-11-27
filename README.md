@@ -9,7 +9,7 @@ Autores: Brayan Quitian – Alejandro Sanabria.
 
 | Qué | Dónde |
 |---|---|
-| Informe | `informe.pdf` |
+| Informe | `MAIA4212_P2_EF.pdf` |
 | Q-tabla del agente entrenado | `agente_final/qtabla.npy` (más `qtabla.csv` legible y `qtabla.json` con hiperparámetros) |
 | Video del agente | `video/agente.mp4` |
 | Código | archivos `*.py` (abajo) |
@@ -47,7 +47,7 @@ Autores: Brayan Quitian – Alejandro Sanabria.
 | (x, y, θ) | con pistas | 30,3% ± 7,8 |
 | Política aleatoria | – | 0,4% |
 
-El agente final (estado completo, recompensa con pistas, 500.000 episodios, 173 s en un Ryzen 5 3600X) llega a la meta en el 39,6% de 1.000 episodios de prueba. El análisis completo está en `informe.pdf`.
+El agente final (estado completo, recompensa con pistas, 500.000 episodios, 173 s en un Ryzen 5 3600X) llega a la meta en el 39,6% de 1.000 episodios de prueba. El análisis completo está en `MAIA4212_P2_EF.pdf`.
 
 ![Mapas de calor](figuras/mapas_calor.png)
 

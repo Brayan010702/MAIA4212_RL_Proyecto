@@ -1,0 +1,6 @@
+estado,recompensa,exito_media,exito_desv,exito_min,exito_max,pasos_exitos_media,giros_media,choques_avanzo_media
+completo,pistas,0.412,0.026,0.396,0.442,16.8,0.203,2.7
+completo,simple,0.398,0.032,0.368,0.431,16.9,0.212,4
+posicion,pistas,0.303,0.078,0.214,0.363,17.3,0.197,295.7
+posicion,simple,0.352,0.018,0.331,0.363,15.3,0.094,327.7
+aleatoria,-,0.004,0,0.004,0.004,74.0,0.741,169

@@ -1,0 +1,25 @@
+{
+  "estado": "posicion",
+  "recompensa": "pistas",
+  "episodios": 500000,
+  "pasos_totales": 7910194,
+  "tiempo_entrenamiento_s": 303.84,
+  "pasos_por_segundo": 26034,
+  "hiperparametros": {
+    "alpha": 0.02,
+    "gamma": 0.99,
+    "epsilon_inicial": 1.0,
+    "epsilon_final": 0.05,
+    "fraccion_decaimiento_epsilon": 0.7,
+    "seed": 123
+  },
+  "sistema": {
+    "cpu": "AMD Ryzen 5 3600X 6-Core Processor",
+    "nucleos_logicos": 12,
+    "ram_gb": 31.9,
+    "sistema_operativo": "Windows 11 (10.0.26300)",
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "gpu": "No utilizada (Q-learning tabular en CPU, un solo hilo)"
+  }
+}
